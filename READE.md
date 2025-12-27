@@ -37,7 +37,7 @@ Como executar o projeto:
 1.certifique-se de ter python 3 instalado 
 2.clone ou baixe este repositório
 3.No terminal, acesse a pasta do projeto
-4.Execute: python man.py
+4.Execute: python main.py
 
 Objetivo do projeto:
 
